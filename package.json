@@ -1,0 +1,16 @@
+{
+  "name": "healthcare-job-board",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=healthcare-job-board-frontend",
+    "start": "node backend/src/server.js",
+    "create-admin": "npm run create-admin --workspace=healthcare-job-board-backend"
+  },
+  "engines": {
+    "node": ">=20 <25"
+  }
+}
